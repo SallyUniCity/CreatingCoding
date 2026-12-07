@@ -76,3 +76,7 @@ Project Documentation – Development notes and progress updates
 Project Goal
 
 This project aims to transform personal listening data into a meaningful visual narrative. Through data collection and creative coding, I hope to reveal patterns in my listening habits, identify favourite songs and albums, and better understand how Sabrina Carpenter's music fits into my everyday life.
+
+
+
+ADD SCAMPER
