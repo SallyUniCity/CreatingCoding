@@ -148,3 +148,6 @@ java.util.Collections.shuffle(circles);
 This changes the order in which data appears and creates a different visual experience each time the sketch is run.
 
 I also reversed the idea of a traditional graph. Instead of using axes and bars, the data is presented as individual interactive objects distributed across the screen.
+
+
+to ensure the sketch runs perfectly it must have a new tab with the background gradient and the please please please audio to be dragged into the sketch for the audio to work
