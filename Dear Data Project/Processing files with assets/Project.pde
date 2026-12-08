@@ -5,7 +5,7 @@ SoundFile Please_Please_Please;
 //creating constants
 int X_AXIS = 2;
 color b1, b2;
-//initalising creating array
+//creating array
 ArrayList<SabCircle> circles = new ArrayList<SabCircle>();
 
 void setup() {
@@ -59,11 +59,7 @@ java.util.Collections.shuffle(circles);
  Please_Please_Please = new SoundFile(this,"Please Please Please (Instrumental).wav");
  Please_Please_Please.play();
  
- 
-
-
 }
-
 
 void draw() {
   // Background gradient
@@ -74,22 +70,16 @@ void draw() {
   for (int i = 0; i < circles.size(); i++) {
     int col = i % 4;
     int row = i / 4;
-
     float x = 200 + col * 330;
     float y = 150 + row * 230;
-
     circles.get(i).display(x, y, 180);
   }
 }
-
-
-
 
 class SabCircle {
   String album;
   String date;
   String listeningTime;
-
   float currentX, currentY, currentSize;
 
   SabCircle(String album, String date, String listeningTime) {
