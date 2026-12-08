@@ -69,8 +69,38 @@ Processing Sketch Files – Source code for the data visualisation
 Project Documentation – Development notes and progress updates
 Project Goal
 
-This project aims to transform personal listening data into a meaningful visual narrative. Through data collection and creative coding, I hope to reveal patterns in my listening habits, identify favourite songs and albums, and better understand how Sabrina Carpenter's music fits into my everyday life.
+Part 2 Development
+for the 2nd part of the project the data will be represented and visualised from my spreadsheet.
 
+The final Processing sketch represents my Sabrina Carpenter listening habits over time and the information included represents most songs from one album listened to on that day , listening duration, and listening frequency.
 
+Data
+By the end of Part 2, I aim to collect and visualise at least 100 observations as required by the Dear Data brief. Each observation represents a listening session and includes information such as:
 
-ADD SCAMPER
+Most-played album of the day
+Date of listening activity
+Total listening time
+Number of songs played
+Repeated songs
+Album diversity within listening sessions
+The dataset is maintained and analysed using Microsoft Excel before being imported into Processing.
+
+Coding and Object-Oriented Design
+The sketch uses object-oriented programming principles through the creation of a custom class called SabCircle.
+
+Each SabCircle object stores information relating to the data from the excel spreadsheet, including:
+
+Album name
+Date
+Listening duration
+
+Interactive Features
+The final sketch includes several interactive features:
+
+Hover animations that enlarge visual elements.
+Dynamic text scaling to ensure all information remains readable.
+A custom red to black gradient background.
+Randomised object ordering using the Collections Shuffle method.
+Audio playback using the Processing Sound library.
+These features encourage users to engage with the visualisation while exploring patterns within the data.
+This project aims to transform personal listening data into a meaningful visual narrative. Through data collection and creative coding, I hope to reveal patterns in my listening habits and identify my favourite songs and albums and better understand on how Sabrina Carpenter's music fits into my everyday life.
