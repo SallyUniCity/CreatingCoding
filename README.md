@@ -10,16 +10,16 @@ For this project, I am collecting data on my Sabrina Carpenter listening habits.
 
 Data Collection
 
-Each observation represents a listening session involving one or more Sabrina Carpenter songs.
+Each data entry represents a listening session involving one or more Sabrina Carpenter songs.
 
-For each observation, I record:
+For each entry, I record:
 
 Song – The song that was played
 Live Performance – Whether the song was a live version or a studio recording
 Duration – The length of the song
 Total Songs – The number of songs listened to during the session
 Total Listening Time – The total amount of time spent listening during that session
-Repeat? – Whether the song was replayed
+how many songs were Repeated? – Whether the song was replayed
 Different Albums – The number of different albums represented in the session
 Listening Time Altogether – The cumulative listening time recorded throughout the project
 Have i Collected 100 Data Points? – Progress towards the target of collecting at least 100 observations
@@ -32,7 +32,7 @@ For Part 1, I will develop a Processing sketch that uses the collected listening
 
 This stage of development will include:
 
-Collecting at least 25 observations
+Collecting a minimum of  25 data points
 Organising and preparing the dataset for use in Processing
 Developing an initial visualisation that communicates patterns within the data
 Using objects and methods to structure and organise the code
@@ -46,7 +46,6 @@ Total listening time
 Number of repeated songs
 Album diversity across listening sessions
 Changes in listening behaviour over time
-Tools Used
 Microsoft Excel
 
 Used to record, organise, and analyse listening data.
@@ -66,8 +65,6 @@ This repository contains the files and resources developed throughout the projec
 README.md – Project overview and documentation
 SABRINA_DATA_COLLECTION.xlsx – Listening dataset
 Processing Sketch Files – Source code for the data visualisation
-Project Documentation – Development notes and progress updates
-Project Goal
 
 Part 2 Development
 for the 2nd part of the project the data will be represented and visualised from my spreadsheet.
