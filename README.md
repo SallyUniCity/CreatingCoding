@@ -101,3 +101,50 @@ Randomised object ordering using the Collections Shuffle method.
 Audio playback using the Processing Sound library.
 These features encourage users to engage with the visualisation while exploring patterns within the data.
 This project aims to transform personal listening data into a meaningful visual narrative. Through data collection and creative coding, I hope to reveal patterns in my listening habits and identify my favourite songs and albums and better understand on how Sabrina Carpenter's music fits into my everyday life.
+
+
+SCAMPER  S C M E R
+Substitute
+
+I substituted a traditional spreadsheet or graph with an interactive Processing visualisation. Instead of displaying the data solely in Microsoft Excel, I used animated circles and album-cover inspired layouts to make the listening data more engaging and visually appealing.
+
+Combine
+
+I combined several different elements into one visualisation:
+
+Listening statistics collected in Excel
+Interactive hover animations
+Album information
+Music playback using the Processing Sound library
+Gradient backgrounds inspired by Sabrina Carpenter's album aesthetics
+
+Modify
+
+I modified the appearance of the data by:
+
+Enlarging circles when the user hovers over them
+Adjusting text size dynamically so information always fits inside each circle
+Using colour gradients to improve the visual design
+Randomising the order of circles to make each sketch execution slightly different
+
+These modifications make the data more interactive and visually interesting.
+
+Eliminate
+
+I eliminated unnecessary complexity by focusing on the most meaningful information:
+
+Most-played album
+Date
+Total listening time
+
+Removing less important details prevents the visualisation from becoming cluttered and allows viewers to identify patterns quickly.
+
+Reverse / Rearrange
+
+I rearranged the dataset by randomly shuffling the circles before displaying them:
+
+java.util.Collections.shuffle(circles);
+
+This changes the order in which data appears and creates a different visual experience each time the sketch is run.
+
+I also reversed the idea of a traditional graph. Instead of using axes and bars, the data is presented as individual interactive objects distributed across the screen.
