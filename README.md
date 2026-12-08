@@ -4,15 +4,9 @@ IN1007 Creative Coding - Dear Data Project
 
 About the Project
 
-Music is an important part of my daily routine, and Sabrina Carpenter is one of the artists I listen to most frequently. Whether I am listening to popular singles such as Espresso, Please Please Please, and Juno or exploring tracks from different albums, I engage with her music regularly throughout the day.
+Listening to Music is an important part of my daily routine and an artist named Sabrina Carpenter is one of the artists I listen to most frequently. Whether I am listening to popular singles such as Espresso, Please Please Please, and Juno or exploring tracks from different albums, I engage with her music regularly throughout the day to keep me thriving.
 
-For this project, I am collecting data on my Sabrina Carpenter listening habits over a two-week period. The aim is to understand how often I listen to her music, which songs I play most frequently, how much time I spend listening overall, and whether I tend to repeat certain songs. By recording my listening activity, I hope to discover patterns in my music consumption that I may not normally notice.
-
-Research Question
-
-How do my Sabrina Carpenter listening habits vary in terms of song choice, listening time, album variety, and repeated plays over a two-week period?
-
-This question will guide my data collection process and help inform the design of my final visualisation.
+For this project, I am collecting data on my Sabrina Carpenter listening habits. The aim is to understand how often I listen to her music, which songs I play most frequently, how much time I spend listening overall, and whether I tend to repeat certain songs and which album i listen to the most on that day. By recording my listening activity, I hope to discover patterns in my music consumption that I may not normally notice.
 
 Data Collection
 
@@ -28,7 +22,7 @@ Total Listening Time – The total amount of time spent listening during that se
 Repeat? – Whether the song was replayed
 Different Albums – The number of different albums represented in the session
 Listening Time Altogether – The cumulative listening time recorded throughout the project
-100 Data Points? – Progress towards the target of collecting at least 100 observations
+Have i Collected 100 Data Points? – Progress towards the target of collecting at least 100 observations
 
 My aim is to collect over 100 listening records by the end of Part 2 of the project.
 
