@@ -104,9 +104,9 @@ This project aims to transform personal listening data into a meaningful visual 
 
 
 SCAMPER  S C M E R
-Substitute
+Subsitute 
 
-I substituted a traditional spreadsheet or graph with an interactive Processing visualisation. Instead of displaying the data solely in Microsoft Excel, I used animated circles and album-cover inspired layouts to make the listening data more engaging and visually appealing.
+removed the circles for geomatry dash designed cubes as its a music based game and visually aesthetic 
 
 Combine
 
