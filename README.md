@@ -104,6 +104,7 @@ This project aims to transform personal listening data into a meaningful visual 
 
 
 SCAMPER  S C M E R
+
 Subsitute 
 
 removed the circles for geomatry dash designed cubes as its a music based game and visually aesthetic 
